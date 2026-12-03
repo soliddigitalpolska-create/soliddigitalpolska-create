@@ -10,3 +10,5 @@ Tworzymy narzędzia Veyrelo do sprawdzania katalogów przed importem do sklepu. 
 [Pobierz paczkę z testu cen WooCommerce](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-ceny-przyklad-2026-12-03). Wydanie zawiera dwa przykładowe cenniki, raport i wynik importu w sklepie testowym.
 
 [Repozytorium i dokumentacja](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13#veyrelo-w-praktyce) · [Diagnoza przykładowych plików katalogu](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/cloudcode-pilots/#diagnoza-katalogu)
+
+[Zadaj publiczne pytanie o narzędzie](https://github.com/soliddigitalpolska-create/soliddigitalpolska-create/issues/new/choose). Pytania o wycenę lub dane własnego sklepu kieruj przez link do diagnozy.
