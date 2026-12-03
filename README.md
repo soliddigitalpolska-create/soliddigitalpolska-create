@@ -9,7 +9,9 @@ Tworzymy narzędzia Veyrelo do sprawdzania katalogów przed importem do sklepu. 
 
 **English** · [Compare CSV prices by SKU or GTIN](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/porownanie-cen/en/). Runs locally in your browser and supports prices in PLN.
 
-**Próba WooCommerce** · Dwie ceny pod jednym EAN wstrzymały aktualizację wariantu. Po potwierdzeniu opakowania testowy import zapisał 24,90 zł i zachował SKU. [Zobacz próbę i pobierz pliki](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/#duplikat-ean) · [English guide](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/en/) · [CLI z raportem HTML i JSON](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-cli-1.2.1-2026-12-03).
+**Próba WooCommerce** · Dwie ceny pod jednym EAN wstrzymały aktualizację wariantu. Po potwierdzeniu opakowania testowy import zapisał 24,90 zł i zachował SKU. [Zobacz próbę i pobierz pliki](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/#duplikat-ean) · [English guide](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/en/) · [CLI z raportem HTML i JSON](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-cli-1.2.2-2026-12-03).
+
+**Próba dopasowania po SKU** · Ten sam kod magazynowy oznaczał sztukę i karton. Raport odnalazł różne EAN, wskazał linie w obu plikach i wstrzymał zmianę ceny. [Raport i dwa pliki CSV](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/#konflikt-sku).
 
 [Pobierz paczkę z testu cen WooCommerce](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-ceny-przyklad-2026-12-03). Wydanie zawiera dwa przykładowe cenniki, raport i wynik importu w sklepie testowym.
 
