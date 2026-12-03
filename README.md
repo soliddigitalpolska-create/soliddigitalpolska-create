@@ -5,7 +5,9 @@ Tworzymy narzędzia Veyrelo do sprawdzania katalogów przed importem do sklepu. 
 - [Porównaj ceny po SKU lub EAN](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/porownanie-cen/). Sprawdź, co zmieniło się między eksportem sklepu a cennikiem dostawcy. Jeśli dostawca używa własnych SKU, wypróbuj przykład po EAN.
 - [Sprawdź katalog CSV](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/csv/). Znajdź duplikaty SKU, błędne ceny i powiązania wariantów. Z wyniku możesz przygotować szkic zapytania.
 - [Zobacz próbę importu WooCommerce](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/maly-import-woocommerce/#proba). Pobierz fikcyjne dane wejściowe i wynik próby pięciu produktów.
-- [Zmień datę w próbce XML dla Shopera](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/proba-xml-ceny-shoper/). Zobacz, które promocje obowiązują i kiedy konflikt cen znika.
+- [Sprawdź promocje i ceny bazowe Shopera](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/proba-xml-ceny-shoper/). Porównaj dwa XML i eksport CSV sklepu. [Pobierz pliki i raport](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-shoper-proba-2026-12-03).
+
+- [Sprawdź duplikaty przed importem do Base](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/kontrola-identyfikatorow/). Porównaj SKU i EAN z arkusza oraz katalogu.
 
 **English** · [Compare CSV prices by SKU or GTIN](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/porownanie-cen/en/). Runs locally in your browser and supports prices in PLN.
 
@@ -13,7 +15,7 @@ Tworzymy narzędzia Veyrelo do sprawdzania katalogów przed importem do sklepu. 
 
 **Próba dopasowania po SKU** · Ten sam kod magazynowy oznaczał sztukę i karton. Raport odnalazł różne EAN, wskazał linie w obu plikach i wstrzymał zmianę ceny. [Raport i dwa pliki CSV](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-po-ean/#konflikt-sku).
 
-**Kontrola po imporcie** · Porównaj eksport przed aktualizacją, plan zmian i świeży eksport z WooCommerce. [Sprawdź trzy pliki lokalnie](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/kontrola-importu/) · [Zobacz, kiedy zmiana regularnej ceny usuwa cenę promocyjną](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-woocommerce/#promocja-a-cena-regularna).
+**Kontrola po imporcie** · Porównaj eksport przed aktualizacją, plan zmian i świeży eksport z WooCommerce. [Sprawdź trzy pliki lokalnie](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/kontrola-importu/) · [Import check in English](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/kontrola-importu/en/) · [Zobacz, kiedy zmiana regularnej ceny usuwa cenę promocyjną](https://soliddigitalpolska-create.github.io/solid-digital-probki250-13/veyrelo/aktualizacja-cen-woocommerce/#promocja-a-cena-regularna).
 
 [Pobierz paczkę z testu cen WooCommerce](https://github.com/soliddigitalpolska-create/solid-digital-probki250-13/releases/tag/veyrelo-ceny-przyklad-2026-12-03). Wydanie zawiera dwa przykładowe cenniki, raport i wynik importu w sklepie testowym.
 
